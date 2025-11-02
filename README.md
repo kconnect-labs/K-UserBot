@@ -1,4 +1,4 @@
-# K-Connect UserBot
+# K-Connect UserBot Automatic NO ACTUAL
 
 Автоматический бот для публикации контента в социальной сети K-Connect.
 
